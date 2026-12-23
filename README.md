@@ -154,7 +154,7 @@ rebuild  -> code guard (security ML)
 
 <p align="center">
   <a href="mailto:prakashganta207@gmail.com"><img src="https://img.shields.io/badge/Email-prakashganta207%40gmail.com-9BD45A?style=for-the-badge&logo=gmail&logoColor=0F1C0E&labelColor=C4CFA1" alt="Email" /></a>
-  <a href="https://github.com/prakashganta207/PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-View-9BD45A?style=for-the-badge&logo=googlechrome&logoColor=0F1C0E&labelColor=C4CFA1" alt="Portfolio" /></a>
+  <a href="https://prakashganta207.github.io/PORTFOLIO/"><img src="https://img.shields.io/badge/Portfolio-View-9BD45A?style=for-the-badge&logo=googlechrome&logoColor=0F1C0E&labelColor=C4CFA1" alt="Portfolio" /></a>
 </p>
 
 <p align="center">
