@@ -52,7 +52,7 @@ rebuild  -> code guard (security ML)
 | 💰 **[Loan & Chit Manager](https://github.com/prakashganta207/Loan-Management-APP)** | Offline Android app for small lenders: daily and monthly loans with an auditable ledger, chit funds with auctions (an auction winner becomes a loan in one step), reports, local backup and UPI payment links. | Flutter · Dart · SQLite |
 | 🛡️ **[Code Guard](https://github.com/prakashganta207/Code-Gaurd)** | ML-based detection and self-correction of security vulnerabilities (XSS, SQL injection, command injection, path traversal and more) in LLM-generated code, built on 35,000 labelled vulnerable/fixed code pairs. *(being rebuilt, repo coming soon)* | Python · Machine Learning · Security |
 | 🩺 **[AI Health Analyzer](https://github.com/prakashganta207/AI_health_analyser)** | Browser-based genetic-risk and lifestyle predictor that uses a forward-chaining expert system to score risk for six diseases. | JavaScript · HTML · CSS |
-| 🌐 **[Portfolio](https://github.com/prakashganta207/PORTFOLIO)** | My personal portfolio site. | HTML · CSS · JavaScript |
+| 🌐 **[Portfolio](https://github.com/prakashganta207/PORTFOLIO)** | [My personal portfolio site](https://prakashganta207.github.io/PORTFOLIO/). | HTML · CSS · JavaScript |
 
 **Fun builds:** [Kaleidoscope Toy](https://github.com/prakashganta207/kaleidoscope-toy) (draw and watch strokes mirror into glowing patterns) · [3D Transformation](https://github.com/prakashganta207/3D-Transformation) (interactive 3D model in the browser)
 
